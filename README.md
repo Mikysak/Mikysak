@@ -3,19 +3,19 @@
 I do some soft dev I guess?
 
 Mostly I sit in my comfy chair, point at things and say *"Claude, make it work. MAKE NO MISTAKES."*
-Sometimes it listens. Sometimes it writes 6,000 tests about it. Both are fine.
+Sometimes it listens. Sometimes it writes an essay about why it doesn't so i open a different chat window and somehow waste even more tokens. Both are fine i guess?
 
 ---
 
-### What I'm building
+### What I'm actually currenetly building
 
 **Jarvis** – my own fully local voice assistant that lives on one gaming PC and fights my games for VRAM.
 
 - Says *"Yes, sir"* when I say *"Hey Jarvis"*, leaves when I say *"Miky out"* (or the ruder version, he gets it).
 - Double clap = he wakes up. Typing on the keyboard = he does **not** wake up anymore (we had a moment).
-- Runs a 27B model squeezed into 1 bit, Whisper for ears, Piper for a voice, and Claude for the hard thinking.
+- Runs a 27B model squeezed into 1,75 bit, Whisper for ears, Piper for a voice, and Claude for the hard thinking.
 - Makes images, videos and 3D-printable models, reads my mail, launches my projects, and can explain how he himself works.
-- Repo goes public once I stop being scared of my own commit history.
+- Repo goes public once I stop being scared of my own commit history (never I dont want to commit myself to anyone!).
 
 Also: a gaming overlay, a pile of small tools, and a lot of *"wait, why is the GPU at 11.9 GB"*.
 
