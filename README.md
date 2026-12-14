@@ -3,7 +3,7 @@
 I do some soft dev I guess?
 
 Mostly I sit in my comfy chair, point at things and say *"Claude, make it work. MAKE NO MISTAKES."*
-Sometimes it listens. Sometimes it writes an essay about why it doesn't, so I open a different chat window and somehow waste even more tokens. Both are fine, I guess?
+Sometimes it listens. Sometimes it writes an essay about why it doesn't work/cannot work, so I open a different chat window and somehow waste even more tokens to make it possible. Both are fine, I guess?
 
 ---
 
