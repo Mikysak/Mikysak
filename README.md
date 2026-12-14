@@ -23,7 +23,7 @@ Also: a gaming overlay, a pile of small tools, and a lot of *"wait, why is the G
 
 ### Stuff I use
 
-`Python` · `llama.cpp` · `Whisper` · `ComfyUI` · `PySide6` · `Windows (unfortunately)` · `Claude Code (like a lot)`
+`Python` · `CUDA` · `PyTorch` · `ONNX Runtime` · `llama.cpp` · `GGUF` · `faster-whisper` · `Silero VAD` · `openWakeWord` · `Piper TTS` · `ComfyUI` · `TRELLIS.2` · `trimesh` · `MediaPipe` · `aiohttp` · `WebSockets` · `PySide6` · `WebView2` · `Tailscale` · `Git` · `GitHub CLI` · `pytest` · `pre-commit` · `Windows (unfortunately)` · `Claude Code (like a lot)` · `whip`
 
 ---
 
