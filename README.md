@@ -1,8 +1,8 @@
-# Hey, I'm Mikys
+# Hey, I'm Miky/Mikys/Mikysak (pick whichever one of my personalities will respond I promise)
 
-I do some soft dev I guess.
+I do some soft dev I guess?
 
-Mostly I sit in Czech Republic, point at things and say *"Claude, make it work. MAKE NO MISTAKES."*
+Mostly I sit in my comfy chair, point at things and say *"Claude, make it work. MAKE NO MISTAKES."*
 Sometimes it listens. Sometimes it writes 6,000 tests about it. Both are fine.
 
 ---
@@ -23,16 +23,15 @@ Also: a gaming overlay, a pile of small tools, and a lot of *"wait, why is the G
 
 ### Stuff I use
 
-`Python` · `llama.cpp` · `Whisper` · `ComfyUI` · `PySide6` · `Windows (unfortunately)` · `Claude Code (a lot)`
+`Python` · `llama.cpp` · `Whisper` · `ComfyUI` · `PySide6` · `Windows (unfortunately)` · `Claude Code (like a lot)`
 
 ---
 
 ### Fun facts
 
-- The PC is for gaming. The AI is a guest. The guest has taken over 7 GB of VRAM.
-- I write tests by asking for tests.
+- The PC is for gaming. The AI is a guest. The guest has taken over 90% of VRAM.
+- I write tests by asking reviewers for tests.
 - Every version of Jarvis is a date, so I always know *when* it broke.
-- Company? I ain't gonna tell you. HAHA.
 
 ---
 
