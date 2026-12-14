@@ -1,4 +1,4 @@
-# Hey, I'm Miky/Mikys/Mikysak (pick whichever one of my personalities responds, I promise)
+# Hey, I'm Miky/Mikys/Mikysak (pick whichever, one of my personalities responds, I promise)
 
 I do some soft dev I guess?
 
